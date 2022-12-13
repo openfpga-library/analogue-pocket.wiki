@@ -1,6 +1,6 @@
-## Cores
+# Cores
 
-### Getting the list of cores
+## Getting the list of cores
 Returns a list of all available cores for the Analogue Pocket.
 
 ```
